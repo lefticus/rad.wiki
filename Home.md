@@ -11,7 +11,7 @@ All instructions are 64bit with optional 1,2,3 64bit operands
 Indexing Modes
 
  * `000` No change in interpretation
- * `001` (Address + Next Operand)
+ * `001` Address + Next Operand
 
 ## Operand Format (8 or more bits)
 
