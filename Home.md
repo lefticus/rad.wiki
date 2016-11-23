@@ -8,6 +8,10 @@ All instructions are 64bit with optional 1,2,3 64bit operands
 |---------------|---------------|---------------|--------------------|---------|
 | 0-4           | 5-7           | 8-15          | 16-18              | 19-63   |
 
+Indexing Modes
+
+ * `000` No change in interpretation
+ * `001` (Address + Next Operand)
 
 ## Operand Format (8 or more bits)
 
