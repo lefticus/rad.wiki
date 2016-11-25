@@ -73,11 +73,11 @@ Indexing Modes
  * `001` A = O1 + O2, B = O3
  * `010` A = O1, B = O2 + O3
 
-| OpCode Mnemonic | OpCode Family | Indexing Mode | OpCode   | Use            |  Description           |
-|-----------------|---------------|---------------|----------|----------------|------------------------|
-| XOR             | `00001`       | XXX           | 00000000 | XOR A, B <, C> | A = A XOR B < XOR C >  |
-| AND             | `00001`       | XXX           | 00000001 | AND A, B <, C> | A = A AND B < AND C >  |
-| OR              | `00001`       | XXX           | 00000010 | OR  A, B <, C> | A = A OR  B < OR  C >  |
+| OpCode Mnemonic | OpCode Family | Indexing Mode | OpCode   | Use              |  Description           |
+|-----------------|---------------|---------------|----------|------------------|------------------------|
+| XOR             | `00001`       | XXX           | 00000000 | `XOR A, B <, C>` | A = A XOR B < XOR C >  |
+| AND             | `00001`       | XXX           | 00000001 | `AND A, B <, C>` | A = A AND B < AND C >  |
+| OR              | `00001`       | XXX           | 00000010 | `OR  A, B <, C>` | A = A OR  B < OR  C >  |
 
 ## Binary Opcodes
 
@@ -91,12 +91,12 @@ Indexing Modes
  * `001` A = O1 + O2, B = O3
  * `010` A = O1, B = O2 + O3
 
-| OpCode Mnemonic | OpCode Family | Indexing Mode | OpCode   | Use        | Description     |
-|-----------------|---------------|---------------|----------|------------|-----------------|
-| ADD             | `00010`       | XXX           | 00000000 | ADD A, B   | A = A + B       |
-| ADC             | `00010`       | XXX           | 00000001 | ADC A, B   | A = A + B + CF  |
-| SUB             | `00010`       | XXX           | 00000010 | SUB A, B   | A = A - B       |
-| SBB             | `00010`       | XXX           | 00000010 | SBB A, B   | A = A - B - CF  |
+| OpCode Mnemonic | OpCode Family | Indexing Mode | OpCode   | Use          | Description     |
+|-----------------|---------------|---------------|----------|--------------|-----------------|
+| ADD             | `00010`       | XXX           | 00000000 | `ADD A, B`   | A = A + B       |
+| ADC             | `00010`       | XXX           | 00000001 | `ADC A, B`   | A = A + B + CF  |
+| SUB             | `00010`       | XXX           | 00000010 | `SUB A, B`   | A = A - B       |
+| SBB             | `00010`       | XXX           | 00000010 | `SBB A, B`   | A = A - B - CF  |
 
 
   
