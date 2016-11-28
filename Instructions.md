@@ -2,41 +2,33 @@
 `XOR`
 
 ```
-PUSH1
-PUSH2
 XOR
-UPDATEFLAGS
-STO1
+UPDATEFLAGS = true
+Pop1 = true
 ```
 
 `OR`
 
 ```
-PUSH1
-PUSH2
 OR
-UPDATEFLAGS
-STO1
+UPDATEFLAGS = true
+Pop1 = true
 ```
 
 `SHL`
 
 ```
-PUSH1
-PUSH2
 SHL
 UPDATEFLAGS
-STO1
+Pop1 = true
 ```
 
 `SHR`
 
 ```
-PUSH1
-PUSH2
 SHR
 UPDATEFLAGS
-STO1
+Pop1 = true
 ```
 
 `ASL`
@@ -53,72 +45,54 @@ NOP
 `ADC`
 
 ```
-PUSH1
-PUSH2
-ADDCF
+ADDCF2
 ADD
-UPDATEFLAGS
-STO1
+UPDATEFLAGS = true
+Pop1 = true
 ```
 
 
 `ADD`
 
 ```
-PUSH1
-PUSH2
 ADD
-UPDATEFLAGS
-STO1
+UPDATEFLAGS = true
+Pop1 = true
 ```
 
 
 `SUB`
 
 ```
-PUSH1
-PUSH2
-NOT
-INC
-ADD
-UPDATEFLAGS
-STO1
+SUB
+UPDATEFLAGS = true
+Pop1 = true
 ```
 
 
 `SBB`
 
 ```
-PUSH1
-PUSH2
-ADDCF
-NOT
-INC
-ADD
-UPDATEFLAGS
-STO1
+ADDCF2
+SUB
+UPDATEFLAGS = true
+Pop1 = true
 ```
 
 
 `TEST`
 
 ```
-PUSH1
-PUSH2
 AND
-UPDATEFLAGS
+UPDATEFLAGS = true
 ```
 
 
 `CMP`
 
 ```
-PUSH1
-PUSH2
-NOT
-INC
-ADD
-UPDATEFLAGS
+SUB
+UPDATEFLAGS = true
 ```
 
 
